@@ -1,0 +1,25 @@
+# Grid Code Coach - Requirements
+# ================================
+# Install with: pip install -r requirements.txt
+
+# Core LangChain
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-openai>=0.1.0
+
+# OpenAI
+openai>=1.0.0
+
+# Vector Database
+chromadb>=0.4.0
+
+# PDF Processing
+pdfplumber>=0.10.0
+
+# Web Interface
+streamlit>=1.30.0
+
+# Utilities
+python-dotenv>=1.0.0
+tiktoken>=0.5.0
